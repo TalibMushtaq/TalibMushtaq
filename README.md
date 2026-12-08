@@ -8,7 +8,7 @@
 # 🛠 Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,python,js,ts,go,rust" />
+  <img src="https://skillicons.dev/icons?i=c,python,js,ts,rust" />
 </p>
 <p>
   <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" />
